@@ -1,0 +1,11 @@
+# this is the plugin config
+# we create commands here, etc
+# basically declaring everything the user sees
+
+main: dev.moonberry.cplugin1
+name: MoonberryPlugin
+version: 0.1
+
+# here commands! ;)
+commands:
+  sendmessage
