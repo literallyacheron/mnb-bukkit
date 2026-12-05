@@ -1,2 +1,3 @@
 # mnb-bukkit
-achsy, AccSniper, hexevil_demon
+### *achsy, AccSniper, hexevil_demon*
+
